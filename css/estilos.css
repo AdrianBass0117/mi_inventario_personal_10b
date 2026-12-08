@@ -81,6 +81,11 @@ body {
     line-height: 1.5;
 }
 
+.total-productos {
+    color: var(--rojo);
+    font-weight: 700;
+}
+
 .campo {
     margin-bottom: 18px;
 }

@@ -135,7 +135,8 @@ $estado = $_GET['estado'] ?? '';
                         <?php if ($busqueda !== ''): ?>
                             Resultados: <?php echo count($productos); ?>
                         <?php else: ?>
-                            Total: <?php echo count($productos); ?>
+                            <strong>Total:</strong>
+                            <span class="total-productos"><?php echo count($productos); ?></span>
                         <?php endif; ?>
                     </p>
                 </div>
