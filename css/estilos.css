@@ -232,7 +232,7 @@ footer {
     padding: 12px 18px;
     border: 0;
     border-radius: 8px;
-    background: #1959a6;
+    background: var(--rojo);
     color: #fff;
     font: inherit;
     font-weight: 600;
